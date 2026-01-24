@@ -1,4 +1,4 @@
-import { openapi as openapiPlugin } from "@bedtime-coders/elysia-openapi";
+import { openapi as openapiPlugin } from "elysiajs-openapi";
 import { staticPlugin } from "@elysiajs/static";
 import { Elysia } from "elysia";
 import { description, title } from "../../../package.json";
