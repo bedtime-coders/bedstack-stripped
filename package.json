@@ -1,6 +1,6 @@
 {
-	"name": "bedstack-stripped",
-	"title": "Bedstack (Stripped)",
+	"name": "bedstack-lite",
+	"title": "Bedstack Lite",
 	"description": "⚡ Stripped version of Bedstack for rapid prototyping",
 	"type": "module",
 	"scripts": {

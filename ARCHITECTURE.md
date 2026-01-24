@@ -1,8 +1,8 @@
-# Bedstack (Stripped) Architecture
+# Bedstack Lite Architecture
 
 ## Overview
 
-**Bedstack (Stripped)** is a _distilled version_ of [the full Bedstack architecture](https://github.com/bedtime-coders/bedstack/blob/main/ARCHITECTURE.md). It keeps the _feature-sliced, modular structure_ but simplifies the layering for _rapid prototyping_.
+**Bedstack Lite** is a _distilled version_ of [the full Bedstack architecture](https://github.com/bedtime-coders/bedstack/blob/main/ARCHITECTURE.md). It keeps the _feature-sliced, modular structure_ but simplifies the layering for _rapid prototyping_.
 
 Each feature is self-contained and designed for clarity, fast development, and maintainability - without the overhead of full enterprise layering.
 
@@ -70,7 +70,7 @@ Example: `Article`, `ArticleRow`, etc.
 Map between DB rows and DTOs (e.g. camelCase conversion, date formatting).
 
 > [!NOTE]
-> Bedstack (Stripped) has much fewer mappers than the full Bedstack - since there are fewer layers.
+> Bedstack Lite has much fewer mappers than the full Bedstack - since there are fewer layers.
 
 ### Project-Level Structure
 
@@ -87,7 +87,7 @@ src/
 drizzle/                   # Migrations, reset, seed
 ```
 
-### When to Use Bedstack (Stripped)
+### When to Use Bedstack Lite
 
 #### ✅ Ideal for:
 
